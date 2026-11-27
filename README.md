@@ -74,8 +74,16 @@ node serve.ts      # play at http://localhost:8080
 
 ## Numbers (flown, not staged)
 
-Two real rescues flown headlessly by `capture.mjs`: RESCUED 2/5, score
-20,000–22,000 (11,000 per clean rescue), STARS 4–6/15, fuel below 45%
-(BINGO banner live on the cover), flood clock under 05:00. The cover,
-night, proof and title shots all show the same flown record. Raw values
-are in `checks.json`; any rounding in this README is noted there.
+Two real rescues flown headlessly by `capture.mjs` — the verified flown
+record for this build (HEAD b11e241):
+
+- **RESCUED 2/5 · score 22,000 · STARS 6/15 · flight 1:19–1:20.**
+- **Rescue 1 — Riverside Tower: 11,000** (FIND 1,000 + PATIENT ABOARD
+  4,000 + DELIVER 5,000 + CLEAN HOVER 1,000).
+- **Rescue 2 — Market Hall: 11,000** (same clean-rescue breakdown).
+- **Fuel 30.6% at cover** — BINGO banner live on the cover shot.
+- **Flood clock 03:41 at cover** (counting down from 05:00).
+
+The cover, night, proof and title shots (`screenshots/01-cover.jpg`
+through `04-title.jpg`) all show the same flown record. Raw values are
+in `checks.json`; any rounding in this README is noted there.
